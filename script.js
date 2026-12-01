@@ -1,6 +1,6 @@
 /* ===== A. PENGATURAN: UBAH BAGIAN INI SESUAI VERSIMU ===== */
 const CONFIG = {
-  targetDate: "2026-12-02T00:00:00", // tanggal & jam ulang tahun
+  targetDate: "2026-12-02T00:00:15", // tanggal & jam ulang tahun
   introText: "Dibuat hanya untukmu cantikk.",
   letter: [
     "💕happy birthday, sayangku 💕",
@@ -16,18 +16,18 @@ const CONFIG = {
     "sekali lagi, happy birthday, perempuan kesayanganku. semoga dunia selalu punya cara untuk membuatmu tersenyum. i love you 💕",
   ],
   photos: [
-    "foto/a.jpg",
-    "foto/b.jpg",
-    "foto/c.jpg",
-    "foto/d.jpg",
-    "foto/f1.jpg",
-    "foto/2.jpg",
-    "foto/3.jpg",
-    "foto/5.jpg",
-    "foto/6.jpg",
-    "foto/8.jpg",
-    "foto/10.jpg",
-    "foto/11.jpg",
+    "a.jpg",
+    "b.jpg",
+    "c.jpg",
+    "d.jpg",
+    "f1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "5.jpg",
+    "6.jpg",
+    "8.jpg",
+    "10.jpg",
+    "11.jpg",
   ], // isi dengan alamat foto, mis. ["foto/1.jpg","foto/2.jpg"]
   videoSrc: "vid.mp4", // mis. "video/pesan.mp4"
   musicSrc:
