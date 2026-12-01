@@ -1,6 +1,6 @@
 /* ===== A. PENGATURAN: UBAH BAGIAN INI SESUAI VERSIMU ===== */
 const CONFIG = {
-  targetDate: "2026-12-02T00:20:00", // tanggal & jam ulang tahun
+  targetDate: "2026-12-02T00:30:00", // tanggal & jam ulang tahun
   introText: "Dibuat hanya untukmu cantikk.",
   letter: [
     "💕happy birthday, sayangku 💕",
